@@ -1,18 +1,17 @@
-Welcome to the PI314---2 wiki!`
+# Medical data classigication
 
-hkhkj`hjhkjhkh``
+## Introdution
 
-1234344
-56787
-mnmnb
+## Import Dataset
 
-uiiuu
-# topic 1
-## sub
-jhkjlk
+## Build the Model
+
+## Process Data
+
+## Output
 
 `select *
 from
 where
 `
-***
+*** qwert
